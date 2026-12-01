@@ -1,9 +1,14 @@
 // *** LIGHTBOX ***
-const LIGHTBOX = document.querySelector("#lightbox"); 
-const LIGHTBOXIMG =("#lightbox img");
-LIGHTBOXIMG.addEventLisstener("click", () => lightbox.close());
+const lightbox = document.querySelector("#lightbox"); 
+
+const lightboxImg = document.querySelector("#lightbox img");
+
+lightbox?.addEventListener("click", () => lightbox.close());
+
 document.body.addEventListener("click", (evt) => {
     if (!evt.target.matches("[data-full-img]")) return;
-    LIGHTBOX.src = evt.target.dataset.fullImg;
-    LIGHTBOXIMG.showModal();
+
+    lightboxImg.src = evt.target.dataset.fullImg;
+    lightbox.showModal();
+
     });
