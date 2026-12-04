@@ -1,3 +1,26 @@
-/**
-* Lightbox
-*/
+img[data-full-img] {
+  cursor: pointer;
+}
+
+#lightbox {
+}
+#lightbox[open] {
+  animation: agrandit 600ms;
+}
+@keyframes agrandit {
+  from {
+    transform: scale(0.1);
+  }
+}
+
+dialog#lightbox::backdrop {
+  animation: fondu 3s;
+}
+@keyframes fondu {
+  from {
+    opacity: 0;
+  }
+}
+
+#lightbox img {
+}
